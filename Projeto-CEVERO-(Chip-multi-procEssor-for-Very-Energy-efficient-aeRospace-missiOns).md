@@ -1,4 +1,4 @@
-Aqui serão relatados os avanços do projeto enquanto a página oficial não fica pronta, até lá links importantes e novas fases do projeto serão relatadas e documentadas aqui. Além disso, essa página também servirá como uma introdução à pesquisa.
+Aqui serão relatados os avanços do projeto enquanto a página oficial não fica pronta, até lá links importantes e novas fases do projeto serão relatadas e documentadas neste espaço. Além disso, essa página também servirá como uma introdução à pesquisa.
 
 A ideia do CEVERO é criar um chip que possa ser usado no espaço, mas o projeto e desenvolvimento de um chip é algo extremamente demorado e custoso, e mesmo um chip feito sob encomenda pode ser muito caro também, portanto procuramos alguma arquitetura aberta para desenvolver o projeto. Após algumas tentativas com diversas ferramentas encontramos o RISC-V, que é uma Instruction Set Architecture (ISA), uma ISA é formada por um conjunto de comandos que compõe um processador, então a partir dele seremos capazes de projetar e simular um chip que atenda às necessidades desejadas (aplicações aeroespaciais). 
 
