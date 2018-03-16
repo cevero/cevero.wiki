@@ -15,13 +15,13 @@
     riscv64-unknown-elf-gcc -o hello hello.c  
     -------- bingo! we'll have our first "hello world!" --------  
 ## Comments
-Depois que o riscv-tools for instalado, para previnir futuros erros, deve-se atualizar a pasta 'riscv-genu-toolchain' do riscv-tools:  
+After the riscv-tools installation, to prevent future errors, you should update the 'riscv-genu-toolchain' folder of riscv-tools:  
 <https://github.com/riscv/riscv-gnu-toolchain>  
-depois disso é necessário configurar o gnu:  
+After this we need to configure GNU:  
 
     cd riscv-tools/riscv-gnu-toolchain
     ./configure --prefix=$RISCV
     make linux  
 
-também é importante atualizar/configurar o kernel (O mais recente que achei foi esse):  
+It's also important to update/configure the kernel (This is the most recent one I found):  
 <https://github.com/cambridgehackers/riscv-linux-4.1.y/blob/master/README.md>
