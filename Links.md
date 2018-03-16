@@ -1,4 +1,4 @@
-## Estruturas RISC - para estudo:
+## RISC Architectures - to study:
 <https://pt.slideshare.net/brunogermano/arquiteturasriscecisc>  
 <https://www.youtube.com/watch?v=XSyH9T-Cj4w](https://www.youtube.com/watch?v=XSyH9T-Cj4w>
 
