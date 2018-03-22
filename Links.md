@@ -1,6 +1,6 @@
 ## RISC Architectures - to study:
 <https://pt.slideshare.net/brunogermano/arquiteturasriscecisc>  
-<https://www.youtube.com/watch?v=XSyH9T-Cj4w](https://www.youtube.com/watch?v=XSyH9T-Cj4w>
+<https://www.youtube.com/watch?v=XSyH9T-Cj4w>  
 <https://www.dropbox.com/s/mc7ngw1nwit7z5o/10.1007-978-3-642-61001-1.pdf?dl=0>
 
 ## RISC-V Tools
