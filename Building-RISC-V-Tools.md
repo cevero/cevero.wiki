@@ -7,7 +7,7 @@
     export PATH=$PATH:$RISCV/bin  
     ./build.sh  
 .... wait a long time ....  
-    ./build-spike-only.sh 
+    `./build-spike-only.sh`  
 
 ## Test
     cd $TOP  
